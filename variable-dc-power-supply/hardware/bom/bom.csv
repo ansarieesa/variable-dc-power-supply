@@ -1,0 +1,21 @@
+No,Item,Quantity,Cost_BDT
+1,AC source,1,
+2,Transformer,1,295
+3,Diode,5,10
+4,Capacitor,5,53
+5,Resistor,20,20
+6,Potentiometer,4,60
+7,Relay,1,35
+8,LM741 IC,2,30
+9,7809 IC,1,10
+10,7812 IC,2,20
+11,LM317T IC,1,20
+12,NPN transistor,3,12
+13,PNP transistor,1,30
+14,Power transistor,2,150
+15,Zener diode,2,4
+16,LED,4,5
+17,Multimeter,1,
+18,Junction,2,80
+19,PCB board,1,300
+20,Breadboard,1,120
